@@ -9,7 +9,7 @@
     "email": "t00737402@mytru.ca",
     "company": "Thompson Rivers University"
   },
-  "lastChangedOn": "2026-12-06T09:22:52.125Z",
+  "lastChangedOn": "2026-12-06T09:51:01.191Z",
   "lastChangedBy": {
     "name": "T00758528",
     "email": "t00758528@mytru.ca",
@@ -16412,6 +16412,18 @@
     "08c7e39b-1ee1-43ca-bfbb-7dcea112fad6": {
       "label": "refers to",
       "template": "<!-- level 1 begin -->\n{{#if (hasOutlinks \"reference\")}}\n  <ul>\n{{/if}}\n{{#eachOutlinkWith type=\"reference\"}}\n  <li>\n    <span>{{#hyperlink}}{{docObjId}}{{/hyperlink}}</span>\n    <span>{{shortDescription maxLength=60}}</span>\n  </li>\n{{/eachOutlinkWith}}\n{{#if (hasOutlinks \"reference\")}}\n  </ul>\n{{/if}}\n<!-- level 1 end -->\n"
+    },
+    "1c58fc13-0e94-44b5-91b2-78087503c29d": {
+      "label": "verifies",
+      "template": "<!-- level 1 begin -->\n{{#if (hasOutlinks \"verification\")}}\n  <ul>\n{{/if}}\n{{#eachOutlinkWith type=\"verification\"}}\n  <li>\n    <span>{{#hyperlink}}{{docObjId}}{{/hyperlink}}</span>\n    <span>{{shortDescription maxLength=60}}</span>\n  </li>\n{{/eachOutlinkWith}}\n{{#if (hasOutlinks \"verification\")}}\n  </ul>\n{{/if}}\n<!-- level 1 end -->\n"
+    },
+    "813ac3f8-4edc-4a07-a45d-9c3ccf0081cc": {
+      "label": "satisfied by",
+      "template": "<!-- level 1 begin -->\n{{#if (hasInlinks \"satisfaction\")}}\n  <ul>\n{{/if}}\n{{#eachInlinkWith type=\"satisfaction\"}}\n  <li>\n    <span>{{#hyperlink}}{{docObjId}}{{/hyperlink}}</span>\n    <span>{{shortDescription maxLength=60}}</span>\n  </li>\n{{/eachInlinkWith}}\n{{#if (hasInlinks \"satisfaction\")}}\n  </ul>\n{{/if}}\n<!-- level 1 end -->\n"
+    },
+    "c1b65d2c-0597-4db0-8ec1-61dc843b1873": {
+      "label": "Satisfies",
+      "template": "<!-- level 1 begin -->\n{{#if (hasOutlinks \"satisfaction\")}}\n  <ul>\n{{/if}}\n{{#eachOutlinkWith type=\"satisfaction\"}}\n  <li>\n    <span>{{#hyperlink}}{{docObjId}}{{/hyperlink}}</span>\n    <span>{{shortDescription maxLength=60}}</span>\n  </li>\n{{/eachOutlinkWith}}\n{{#if (hasOutlinks \"satisfaction\")}}\n  </ul>\n{{/if}}\n<!-- level 1 end -->\n"
     }
   },
   "views": {
