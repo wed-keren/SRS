@@ -9,7 +9,7 @@
     "email": "t00737402@mytru.ca",
     "company": "Thompson Rivers University"
   },
-  "lastChangedOn": "2026-12-06T09:51:01.191Z",
+  "lastChangedOn": "2026-12-06T09:52:18.743Z",
   "lastChangedBy": {
     "name": "T00758528",
     "email": "t00758528@mytru.ca",
@@ -3480,6 +3480,11 @@
               "id": "478",
               "guid": "02ad1046-95ff-4784-876d-8e82aeacd2b5",
               "text": "<p>- FR-1.1: The system shall provide a registration form for individuals who wish to become volunteers.</p><p><br></p>",
+              "links": {
+                "satisfaction": [
+                  "URD-578"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "181",
@@ -3502,6 +3507,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:33:53.090Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-578"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -3509,6 +3528,11 @@
               "id": "479",
               "guid": "1af176a1-0ce4-4166-bd3e-8c8494c006da",
               "text": "<p>- FR-1.2: The system shall collect and store volunteers' personal details, skills, education, qualifications, interests, and availability.</p><p><br></p>",
+              "links": {
+                "satisfaction": [
+                  "URD-578"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "181",
@@ -3542,6 +3566,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:34:44.068Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-578"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -3549,6 +3587,11 @@
               "id": "480",
               "guid": "497e12b4-ac5e-4a96-aacf-da07f9c6f8f3",
               "text": "<p>- FR-1.3: The system shall allow volunteers to view and update their profile information and availability.</p><p><br></p>",
+              "links": {
+                "satisfaction": [
+                  "URD-580"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "181",
@@ -3582,6 +3625,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:34:52.390Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-580"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -3589,6 +3646,11 @@
               "id": "481",
               "guid": "7a03592c-35ef-4d5f-aa97-effc6e6392f5",
               "text": "<p>- FR-1.4: The system shall allow administrators to review and manage volunteer profiles.</p><p><br></p>",
+              "links": {
+                "satisfaction": [
+                  "URD-580"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "181",
@@ -3611,6 +3673,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:34:57.806Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-580"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -3618,6 +3694,11 @@
               "id": "482",
               "guid": "ebd5d57d-f51c-4d3b-a3c6-592c0f2a9088",
               "text": "<p>- FR-1.5: The system shall identify missing required information and display an error message before saving.</p><p><br></p>",
+              "links": {
+                "satisfaction": [
+                  "URD-578"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "181",
@@ -3651,6 +3732,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:35:08.008Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-578"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -3658,6 +3753,11 @@
               "id": "483",
               "guid": "6dd6544d-f063-4a84-8fe6-0aff6afa9e3f",
               "text": "<p>- FR-1.6: The system shall maintain certificate verification status for qualifications that require verification.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-576"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "181",
@@ -3680,6 +3780,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:35:12.141Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-576"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -3687,6 +3801,11 @@
               "id": "592",
               "guid": "8aa03cb6-9f6c-4019-8554-ed208a3af8c4",
               "text": "<p>- FR-1.7: The system shall allow volunteers to specify their preferred volunteer activities.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-578"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "181",
@@ -3720,6 +3839,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:39:31.218Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-578"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -3727,6 +3860,11 @@
               "id": "593",
               "guid": "b6ce9fff-fc71-45ef-a20c-65bdf70392d1",
               "text": "<p>- FR-1.8: The system shall allow administrators to enter a volunteer profile on an applicant's behalf.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-578"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "181",
@@ -3760,6 +3898,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:39:33.928Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-578"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -3767,6 +3919,11 @@
               "id": "594",
               "guid": "19ae1db1-ee39-4bf4-8c72-314e10223251",
               "text": "<p>- FR-1.9: The system shall reject a registration whose email address already exists.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-578"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "181",
@@ -3800,6 +3957,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:39:36.496Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-578"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -3807,6 +3978,11 @@
               "id": "595",
               "guid": "13d5e7e7-d6cc-4035-8b89-813fe2c7e21a",
               "text": "<p>- FR-1.10: The system shall mark a volunteer who leaves as Inactive rather than deleting the record.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-580"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "181",
@@ -3840,6 +4016,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:39:38.792Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-580"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -3847,6 +4037,11 @@
               "id": "596",
               "guid": "464ed720-3a6e-4fc1-9a00-7b962755dc58",
               "text": "<p>- FR-1.11: The system shall recommend volunteer opportunities to each volunteer based on their interests and availability.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-579"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "181",
@@ -3880,6 +4075,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:39:41.179Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-579"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -3887,6 +4096,11 @@
               "id": "597",
               "guid": "83b76632-e774-4bf2-b95a-9980207ae67d",
               "text": "<p>- FR-1.12: The system shall request educational qualification details from applicants who indicate they intend to teach students.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-578"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "181",
@@ -3920,6 +4134,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:39:43.617Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-578"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             }
@@ -4328,6 +4556,11 @@
               "id": "491",
               "guid": "c943510d-2c68-42c0-bec9-4eb33a9cb08c",
               "text": "<p>- FR-2.1: The system shall allow administrators to review volunteer applications.</p><p><br></p>",
+              "links": {
+                "satisfaction": [
+                  "URD-576"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "323",
@@ -4350,6 +4583,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:36:27.120Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-576"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -4357,6 +4604,11 @@
               "id": "492",
               "guid": "b5f3e548-4a09-4665-9aab-67499491f2ae",
               "text": "<p>- FR-2.2: The system shall support submitting background check requests through the government's BCS.</p><p><br></p>",
+              "links": {
+                "satisfaction": [
+                  "URD-576"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "323",
@@ -4379,6 +4631,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:36:32.799Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-576"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -4386,6 +4652,11 @@
               "id": "493",
               "guid": "5f268bdf-5c90-460d-8873-20a949d10e01",
               "text": "<p>- FR-2.3: The system shall track background check statuses, including pending, in progress, approved, and rejected</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-576"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "323",
@@ -4430,6 +4701,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:32:37.915Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-576"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -4437,6 +4722,11 @@
               "id": "494",
               "guid": "3c8685ee-3d51-42c1-b75a-5eb67e320736",
               "text": "<p>- FR-2.4: The system shall prevent volunteer approval until all required background checks are approved and, for volunteers who intend to teach, their educational certificates are verified.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-576"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "323",
@@ -4481,6 +4771,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:32:47.585Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-576"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -4488,6 +4792,11 @@
               "id": "495",
               "guid": "f8d63d45-bb12-4c98-a3b1-2581cdef4403",
               "text": "<p>- &nbsp;FR-2.5: The system shall notify administrators when the external BCS is unavailable.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-576"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "323",
@@ -4510,6 +4819,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:36:52.547Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-576"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -4517,6 +4840,11 @@
               "id": "598",
               "guid": "388660c6-08d1-4010-8dec-09e1948794c9",
               "text": "<p>- FR-2.6: The system shall record the outcome of each approval decision (Approved or Rejected) with the decision date.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-576"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "323",
@@ -4550,6 +4878,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:39:26.341Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-576"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -4557,6 +4899,11 @@
               "id": "599",
               "guid": "98f16c39-af8d-479b-b734-dbfc1f4b60d1",
               "text": "<p>- FR-2.7: The system shall notify the volunteer of the approval outcome.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-576"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "323",
@@ -4579,6 +4926,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:39:11.401Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-576"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -4586,6 +4947,11 @@
               "id": "600",
               "guid": "64d4df1d-bf1a-4b38-bcf6-557150eef910",
               "text": "<p>- FR-2.8: The system shall retain a background check request and process it when the BCS becomes available again.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-576"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "323",
@@ -4608,6 +4974,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:39:22.601Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-576"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             }
@@ -5012,6 +5392,11 @@
               "id": "504",
               "guid": "38d8a8f8-1e94-45c6-ad0c-94b6233a1902",
               "text": "<p>- FR-3.1: The system shall allow authorized SPCC employees to create senior profiles.</p><p><br></p>",
+              "links": {
+                "satisfaction": [
+                  "URD-575"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "324",
@@ -5034,6 +5419,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:39:06.146Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-575"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -5041,6 +5440,11 @@
               "id": "505",
               "guid": "f703bcc3-4c68-4e0f-9659-a93e0ebee627",
               "text": "<p>- FR-3.2: The system shall collect and store seniors' personal details, contact information, and requested support services.</p><p><br></p>",
+              "links": {
+                "satisfaction": [
+                  "URD-575"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "324",
@@ -5063,6 +5467,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:39:16.315Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-575"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -5070,6 +5488,11 @@
               "id": "506",
               "guid": "1d5464fd-e654-4a2b-bdd2-7ac830b633f0",
               "text": "<p>- FR-3.3: The system shall allow employees to search for existing senior profiles to avoid duplicate records.</p><p><br></p>",
+              "links": {
+                "satisfaction": [
+                  "URD-575"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "324",
@@ -5092,6 +5515,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:39:26.429Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-575"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -5099,6 +5536,11 @@
               "id": "507",
               "guid": "9cabace4-57da-40be-8aa1-949f603fa0af",
               "text": "<p>- FR-3.4: The system shall allow employees to update senior profiles and manage support case records.</p><p><br></p>",
+              "links": {
+                "satisfaction": [
+                  "URD-575"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "324",
@@ -5121,6 +5563,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:39:32.738Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-575"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -5128,6 +5584,11 @@
               "id": "508",
               "guid": "bb9cf6b6-5bb2-422e-a42d-432ae80e3197",
               "text": "<p>- FR-3.5: The system shall display the current status of each case and maintain a record of case updates.</p><p><br></p>",
+              "links": {
+                "satisfaction": [
+                  "URD-575"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "324",
@@ -5150,6 +5611,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:39:39.428Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-575"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -5157,6 +5632,11 @@
               "id": "509",
               "guid": "479cb0ca-a8be-4e30-9d8d-13b9612b4339",
               "text": "<p>- FR-3.6: The system shall identify missing required information and display an error message before saving.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-575"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "324",
@@ -5179,6 +5659,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:39:42.947Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-575"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             }
@@ -5652,6 +6146,11 @@
               "id": "520",
               "guid": "5da2076f-b556-4338-8fdd-2f91a77663e5",
               "text": "<p>- FR-4.1: The system shall recommend volunteers by comparing case requirements with volunteer qualifications, availability, and interests.</p><p><br></p>",
+              "links": {
+                "satisfaction": [
+                  "URD-579"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "325",
@@ -5674,6 +6173,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:40:58.445Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-579"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -5681,6 +6194,11 @@
               "id": "521",
               "guid": "d7a47b91-16ad-477f-a87c-1b9bca37b9f2",
               "text": "<p>- FR-4.2: The system shall consider previous assignments and engagement scores when recommending volunteers.</p><p><br></p>",
+              "links": {
+                "satisfaction": [
+                  "URD-579"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "325",
@@ -5703,6 +6221,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:41:03.620Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-579"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -5710,6 +6242,11 @@
               "id": "522",
               "guid": "86c477ae-5cb6-4c88-a9f1-337332d5e389",
               "text": "<p>- FR-4.3: The system shall exclude volunteers who have not completed the required background checks.</p><p><br></p>",
+              "links": {
+                "satisfaction": [
+                  "URD-579"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "325",
@@ -5732,6 +6269,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:41:08.933Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-579"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -5739,6 +6290,11 @@
               "id": "523",
               "guid": "7e1d9e35-35c2-4a83-8577-81c93f1beea5",
               "text": "<p>- FR-4.4: The system shall allow administrators to review recommended volunteers and their relevant information.</p><p><br></p>",
+              "links": {
+                "satisfaction": [
+                  "URD-579"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "325",
@@ -5761,6 +6317,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:41:14.637Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-579"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -5768,6 +6338,11 @@
               "id": "524",
               "guid": "27cd1673-fcf8-476e-a3ea-77ade94876c4",
               "text": "<p>- FR-4.5: The system shall allow administrators to assign approved volunteers to senior support cases.</p><p><br></p>",
+              "links": {
+                "satisfaction": [
+                  "URD-579"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "325",
@@ -5790,6 +6365,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:41:20.020Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-579"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -5797,6 +6386,11 @@
               "id": "525",
               "guid": "939a52d8-29eb-406a-81c8-7953e97e3a5c",
               "text": "<p>- FR-4.6: The system shall verify volunteer approval and availability before confirming an assignment.</p><p><br></p>",
+              "links": {
+                "satisfaction": [
+                  "URD-579"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "325",
@@ -5819,6 +6413,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:41:25.629Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-579"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -5826,6 +6434,11 @@
               "id": "526",
               "guid": "a8e8d8ae-cb0e-44d0-9277-2d7b501fdfd1",
               "text": "<p>- FR-4.7: The system shall save confirmed assignments and update the related case records.</p><p><br></p>",
+              "links": {
+                "satisfaction": [
+                  "URD-579"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "325",
@@ -5848,6 +6461,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:41:31.982Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-579"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -5855,6 +6482,11 @@
               "id": "527",
               "guid": "4702633b-dc6c-4591-a99d-a94990e652ef",
               "text": "<p>- FR-4.8: The system shall prevent unapproved or unavailable volunteers from being assigned and inform administrators when no suitable candidate is available.</p><p><br></p>",
+              "links": {
+                "satisfaction": [
+                  "URD-579"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "325",
@@ -5877,6 +6509,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:41:37.071Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-579"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -5884,6 +6530,11 @@
               "id": "528",
               "guid": "0a52e2c1-b667-4ce8-971d-36fa0770f415",
               "text": "<p>- FR-4.9: The system shall alert administrators when a case has remained unassigned two days after it was reported, so that assignment can be completed within three days</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-579"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "325",
@@ -5917,6 +6568,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:30:45.284Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-579"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -5924,6 +6589,11 @@
               "id": "602",
               "guid": "8388cab9-265a-4727-a0bc-1d7e60579fa5",
               "text": "<p>- FR-4.10: The system shall display open senior cases to administrators for assignment.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-579"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "325",
@@ -5946,6 +6616,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:40:48.183Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-579"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -5953,6 +6637,11 @@
               "id": "603",
               "guid": "0563be3c-dd34-4389-a3a8-0a27107656a6",
               "text": "<p>- FR-4.11: The system shall display each candidate's past volunteering history, engagement score, and interested case categories before the administrator confirms an assignment.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-579"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "325",
@@ -5975,6 +6664,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:41:00.872Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-579"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -5985,6 +6688,9 @@
               "links": {
                 "reference": [
                   "URD-666"
+                ],
+                "satisfaction": [
+                  "URD-579"
                 ]
               },
               "history": [
@@ -6023,6 +6729,20 @@
                     "name": "T00758528"
                   },
                   "changedOn": "2026-12-06T09:19:14.685Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-579"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -6030,6 +6750,11 @@
               "id": "605",
               "guid": "7c14a161-7db5-4168-bcec-825cce26714a",
               "text": "<p>- FR-4.13: The system shall, when the volunteer accepts, set the assignment to Active and notify the administrator and the SPCC employee.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-579"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "325",
@@ -6052,6 +6777,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:41:22.711Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-579"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -6059,6 +6798,11 @@
               "id": "606",
               "guid": "0aa1cfad-4a0d-460e-b336-21634b245e7a",
               "text": "<p>- FR-4.14: The system shall, when the volunteer declines, return the case to Open and notify the administrator.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-579"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "325",
@@ -6081,6 +6825,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:41:35.626Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-579"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -6088,6 +6846,11 @@
               "id": "607",
               "guid": "1c602cdc-5087-4357-9345-2281b2481cc3",
               "text": "<p>- FR-4.15: The system shall prevent a second active assignment on a case that already has one.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-579"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "325",
@@ -6110,6 +6873,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:41:48.992Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-579"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -6117,6 +6894,11 @@
               "id": "608",
               "guid": "8b3a409d-84a1-49d5-82ec-8f79dd9ff819",
               "text": "<p>- FR-4.16: The system shall allow administrators to deactivate an assignment if a safety concern is identified.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-579"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "325",
@@ -6139,6 +6921,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:42:00.519Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-579"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             }
@@ -6575,6 +7371,9 @@
               "links": {
                 "reference": [
                   "URD-665"
+                ],
+                "satisfaction": [
+                  "URD-577"
                 ]
               },
               "history": [
@@ -6613,6 +7412,20 @@
                     "name": "T00758528"
                   },
                   "changedOn": "2026-12-06T09:19:14.685Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-577"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -6620,6 +7433,11 @@
               "id": "539",
               "guid": "f5a9c493-d49c-4f01-bcf6-0aec753461a7",
               "text": "<p>- FR-5.2: The system shall use case records and volunteer availability when preparing forecasts.</p><p><br></p>",
+              "links": {
+                "satisfaction": [
+                  "URD-577"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "326",
@@ -6642,6 +7460,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:42:54.191Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-577"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -6649,6 +7481,11 @@
               "id": "540",
               "guid": "be56d9d6-5299-44c2-9f7c-e9bb48259f5c",
               "text": "<p>- FR-5.3: The system shall identify periods when expected demand may exceed available volunteers.</p><p><br></p>",
+              "links": {
+                "satisfaction": [
+                  "URD-577"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "326",
@@ -6671,6 +7508,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:42:59.726Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-577"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -6678,6 +7529,11 @@
               "id": "541",
               "guid": "2ed28648-3f2a-4d64-976d-438777d15256",
               "text": "<p>- FR-5.4: The system shall allow administrators to request and view forecast reports.</p><p><br></p>",
+              "links": {
+                "satisfaction": [
+                  "URD-577"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "326",
@@ -6700,6 +7556,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:43:05.208Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-577"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -6707,6 +7577,11 @@
               "id": "542",
               "guid": "2e27e1e9-6a4d-42ae-a785-4c4db42d6201",
               "text": "<p>- FR-5.5: The system shall generate daily reports containing the report date, new volunteers registered, new cases registered, assignments made, accepted, declined and pending, cases still open, and volunteers currently not assigned.</p><p><br></p>",
+              "links": {
+                "satisfaction": [
+                  "URD-577"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "326",
@@ -6740,6 +7615,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:31:10.892Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-577"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -6747,6 +7636,11 @@
               "id": "543",
               "guid": "5b8628b6-d17c-425c-b0a5-6a3d23fe8952",
               "text": "<p>- FR-5.6: The system shall provide volunteer engagement information for administrative review.</p><p><br></p>",
+              "links": {
+                "satisfaction": [
+                  "URD-582"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "326",
@@ -6769,6 +7663,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:43:16.302Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-582"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -6776,6 +7684,11 @@
               "id": "544",
               "guid": "e7ea2ea3-fd57-4cd9-9f1f-19e70d06c31c",
               "text": "<p>- FR-5.7: The system shall display an error message if required information is unavailable or a report cannot be generated.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-577"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "326",
@@ -6798,6 +7711,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:43:20.047Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-577"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -6805,6 +7732,11 @@
               "id": "609",
               "guid": "af41426a-a1f5-4e22-934a-6382efa16b77",
               "text": "<p>- FR-5.8: The system shall generate a volunteer history report showing a volunteer's past assignments (case, category, dates, outcome), engagement score, and interested categories, most recent first.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-582"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "326",
@@ -6827,6 +7759,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:42:14.208Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-582"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -6834,6 +7780,11 @@
               "id": "610",
               "guid": "1d8c0190-1366-4745-bb66-e65874e501cd",
               "text": "<p>- FR-5.9: The system shall show administrators cases that were reported in the last two years.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-582"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "326",
@@ -6856,6 +7807,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:42:26.960Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-582"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             }
@@ -7184,6 +8149,11 @@
               "id": "550",
               "guid": "77d88726-abd2-40a4-aefd-247ef04ea261",
               "text": "<p>- FR-6.1: The system shall notify volunteers when they receive a new assignment.</p><p><br></p>",
+              "links": {
+                "satisfaction": [
+                  "URD-579"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "328",
@@ -7206,6 +8176,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:44:02.613Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-579"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -7213,6 +8197,11 @@
               "id": "551",
               "guid": "274009a0-08f4-4236-b759-f6513e6b53bc",
               "text": "<p>- FR-6.2: The system shall alert administrators when possible volunteer shortages are identified.</p><p><br></p>",
+              "links": {
+                "satisfaction": [
+                  "URD-577"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "328",
@@ -7235,6 +8224,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:44:07.273Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-577"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -7242,6 +8245,11 @@
               "id": "552",
               "guid": "c4b128c5-48b4-4fd2-a998-aee34e5fdca8",
               "text": "<p>- FR-6.3: The system shall provide daily updates about upcoming volunteer requirements.</p><p><br></p>",
+              "links": {
+                "satisfaction": [
+                  "URD-577"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "328",
@@ -7264,6 +8272,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:44:12.130Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-577"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -7271,6 +8293,11 @@
               "id": "553",
               "guid": "fb104b0e-d093-42f0-94d9-3957b872a9db",
               "text": "<p>- FR-6.4: The system shall support email, SMS, and in-application notifications.</p><p><br></p>",
+              "links": {
+                "satisfaction": [
+                  "URD-579"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "328",
@@ -7293,6 +8320,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:44:17.673Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-579"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -7300,6 +8341,11 @@
               "id": "554",
               "guid": "f24157a8-49fa-434d-91be-1ae21f727384",
               "text": "<p>- FR-6.5: The system shall record unsuccessful notification attempts and inform administrators about delivery problems.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-579"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "328",
@@ -7322,6 +8368,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:44:21.080Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-579"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -7329,6 +8389,11 @@
               "id": "611",
               "guid": "d12a59de-ea5f-4635-b24c-6b9983c39ca6",
               "text": "<p>- FR-6.6: The system shall notify administrators when a volunteer declines an assignment.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-579"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "328",
@@ -7351,6 +8416,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:42:45.256Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-579"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -7358,6 +8437,11 @@
               "id": "612",
               "guid": "c54182e0-d8c6-4127-b41e-c1bdf7ae9c1b",
               "text": "<p>- FR-6.7: The system shall notify administrators when a volunteer concern is reported.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-582"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "328",
@@ -7380,6 +8464,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:42:57.202Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-582"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -7387,6 +8485,11 @@
               "id": "613",
               "guid": "80c49f01-c57a-447c-90bf-b6a36a217ebc",
               "text": "<p>- FR-6.8: The system shall notify administrators when a possible commitment issue is detected.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-582"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "328",
@@ -7409,6 +8512,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:43:08.511Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-582"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             }
@@ -7748,6 +8865,11 @@
               "id": "456",
               "guid": "748923f1-8078-4647-a5dc-d69257cc6277",
               "text": "<p>- FR-7.1: The system shall require users to log in before accessing protected features.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-583"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "329",
@@ -7781,6 +8903,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:29:26.167Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-583"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -7788,6 +8924,11 @@
               "id": "457",
               "guid": "6a01f6fc-6a61-4343-996a-8e4f2918b714",
               "text": "<p>- FR-7.2: The system shall verify user credentials before allowing access.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-583"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "329",
@@ -7810,6 +8951,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:29:34.134Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-583"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -7817,6 +8972,11 @@
               "id": "458",
               "guid": "953fe9e0-19ab-4578-bb2f-28b8b0b7ed56",
               "text": "<p>- FR-7.3: The system shall control available features and information according to user roles.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-583"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "329",
@@ -7839,6 +8999,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:29:43.287Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-583"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -7846,6 +9020,11 @@
               "id": "459",
               "guid": "649ed068-7c4e-4e47-bf5a-931ea680c607",
               "text": "<p>- FR-7.4: Only authorized SPCC employees and administrators shall be allowed to create, view, and manage senior profiles.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-583"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "329",
@@ -7879,6 +9058,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:33:01.567Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-583"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -7886,6 +9079,11 @@
               "id": "460",
               "guid": "f99c2ec3-0a1e-43b0-a5da-769ad1131f51",
               "text": "<p>- FR-7.5: Volunteer approval and assignment functions shall be restricted to authorized administrators.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-583"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "329",
@@ -7908,6 +9106,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:29:57.717Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-583"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -7915,6 +9127,11 @@
               "id": "461",
               "guid": "b6dc0b1d-e6e4-48f8-85b8-edb73fd2de9f",
               "text": "<p>- FR-7.6: The system shall protect personal information from unauthorized access.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-583"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "329",
@@ -7937,6 +9154,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:30:05.687Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-583"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -7944,6 +9175,11 @@
               "id": "462",
               "guid": "c2f82824-f072-4fb0-b318-b3b1f9d60583",
               "text": "<p>- FR-7.7: Volunteers shall only be able to view information about students they have been assigned to work with.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-583"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "329",
@@ -7966,6 +9202,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:30:11.881Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-583"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -7973,6 +9223,11 @@
               "id": "463",
               "guid": "cf617a33-838f-4563-b433-628c0acbff9e",
               "text": "<p>- FR-7.8: Access to volunteer history and engagement records shall be limited to authorized administrators.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-583"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "329",
@@ -7995,6 +9250,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T22:30:19.815Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-583"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -8002,6 +9271,11 @@
               "id": "585",
               "guid": "1f5249de-989a-45e4-a5b3-e6d20d635471",
               "text": "<p>- FR-7.9: Volunteers shall be able to view only the name, contact details, address, and support needs of the seniors assigned to them.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-583"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "329",
@@ -8046,6 +9320,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:33:39.651Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-583"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -8056,6 +9344,9 @@
               "links": {
                 "reference": [
                   "URD-668"
+                ],
+                "satisfaction": [
+                  "URD-583"
                 ]
               },
               "history": [
@@ -8094,6 +9385,20 @@
                     "name": "T00758528"
                   },
                   "changedOn": "2026-12-06T09:19:14.685Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-583"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             }
@@ -8525,6 +9830,11 @@
               "id": "636",
               "guid": "02d91b26-4c0e-47a1-9c8b-b7891fce82b8",
               "text": "<p>- FR-8.1: The system shall allow volunteers to record a progress report for each assignment.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-581"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "619",
@@ -8547,6 +9857,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:52:05.375Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-581"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -8554,6 +9878,11 @@
               "id": "637",
               "guid": "d76294ec-56d4-4656-ba2a-594108fb1f67",
               "text": "<p>- FR-8.2: The system shall allow volunteers to mark an assignment completed and shall update the volunteer activity record when they do.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-581"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "619",
@@ -8576,6 +9905,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:52:17.927Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-581"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -8586,6 +9929,9 @@
               "links": {
                 "reference": [
                   "URD-664"
+                ],
+                "satisfaction": [
+                  "URD-582"
                 ]
               },
               "history": [
@@ -8624,6 +9970,20 @@
                     "name": "T00758528"
                   },
                   "changedOn": "2026-12-06T09:19:14.685Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-582"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -8634,6 +9994,9 @@
               "links": {
                 "reference": [
                   "URD-667"
+                ],
+                "satisfaction": [
+                  "URD-582"
                 ]
               },
               "history": [
@@ -8672,6 +10035,20 @@
                     "name": "T00758528"
                   },
                   "changedOn": "2026-12-06T09:19:14.685Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-582"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -8679,6 +10056,11 @@
               "id": "640",
               "guid": "114a83b3-638c-46a0-8bf5-1da7c723aea2",
               "text": "<p>- FR-8.5: The system shall allow volunteers to report concerns about the health, safety, or social and mental condition of a senior or student, and shall record them.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-581"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "619",
@@ -8701,6 +10083,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:53:00.279Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-581"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -8708,6 +10104,11 @@
               "id": "641",
               "guid": "a246186a-ecb0-4f14-9fb4-0efaffc8a565",
               "text": "<p>- FR-8.6: The system shall allow administrators to review recorded concerns.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-582"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "619",
@@ -8730,6 +10131,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:53:10.544Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-582"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -8737,6 +10152,11 @@
               "id": "642",
               "guid": "56503c95-033f-4acf-a182-bc6965384dc3",
               "text": "<p>- FR-8.7: The system shall keep volunteer activity records for two years.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-582"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "619",
@@ -8759,6 +10179,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:53:27.278Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-582"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             }
@@ -9086,6 +10520,11 @@
               "id": "658",
               "guid": "af472cf8-e5cf-4491-a0da-170981e789b7",
               "text": "<p>- FR-9.1: The system shall allow school administrators to submit requests for volunteers.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-584"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "644",
@@ -9108,6 +10547,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:59:45.853Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-584"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -9115,6 +10568,11 @@
               "id": "659",
               "guid": "8c91e6f4-a24e-403e-8061-cbebb288264c",
               "text": "<p>- FR-9.2: The system shall allow administrators to review, approve, or reject school requests.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-584"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "644",
@@ -9137,6 +10595,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-05T23:59:56.195Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-584"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -9144,6 +10616,11 @@
               "id": "660",
               "guid": "a0f58355-4a8b-4e3f-8ae1-2d67746a635a",
               "text": "<p>- FR-9.3: The system shall allow school administrators to view the status of their requests.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-584"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "644",
@@ -9166,6 +10643,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-06T00:00:06.023Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-584"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -9173,6 +10664,11 @@
               "id": "661",
               "guid": "217d4060-126f-4faa-a06d-77dbd1991878",
               "text": "<p>- FR-9.4: The system shall allow assignment to student cases only for volunteers whose educational certificates are verified.</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-584"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "644",
@@ -9195,6 +10691,20 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-06T00:00:15.932Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-584"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             }
@@ -11323,6 +12833,12 @@
               "id": "364",
               "guid": "61c1d4d0-604d-452c-9c15-49ed4bc98916",
               "text": "<p>UI-1: The login page shall collect the user's credentials and display an error message when they are incorrect.(FR-7.1, FR-7.2)</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-456",
+                  "URD-457"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "230",
@@ -11345,6 +12861,21 @@
                     "name": "T00758528"
                   },
                   "changedOn": "2026-12-01T01:15:21.509Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-456",
+                      "URD-457"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -11352,6 +12883,11 @@
               "id": "365",
               "guid": "753dfa0a-6e12-4ac7-909a-eee15f20822a",
               "text": "<p>UI-2: After login, the VMS shall display only the menus, functions, and information permitted for the user's role.(FR-7.3)</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-458"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "230",
@@ -11374,6 +12910,20 @@
                     "name": "T00758528"
                   },
                   "changedOn": "2026-12-01T01:15:46.038Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-458"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -11381,6 +12931,13 @@
               "id": "366",
               "guid": "b4d868ca-7508-43d1-8ade-87e5b6c41aad",
               "text": "<p>UI-3: The volunteer interface shall allow applicants to register, and volunteers to view and update their profilesand availability and to view their assignments. (FR-1.1, FR-1.3, FR-6.1)</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-478",
+                  "URD-480",
+                  "URD-550"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "230",
@@ -11403,6 +12960,22 @@
                     "name": "T00758528"
                   },
                   "changedOn": "2026-12-01T01:18:38.016Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-478",
+                      "URD-480",
+                      "URD-550"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -11410,6 +12983,15 @@
               "id": "367",
               "guid": "a3094dbb-a7e3-4304-b406-a2e5347eebfe",
               "text": "<p>UI-4: The SPCC employee interface shall allow employees to search for, create, and update senior profiles and to manage case status on screens suited to data entry during a telephone call. (FR-3.1 to FR-3.5)</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-504",
+                  "URD-505",
+                  "URD-506",
+                  "URD-507",
+                  "URD-508"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "230",
@@ -11443,6 +13025,24 @@
                     "name": "T00758528"
                   },
                   "changedOn": "2026-12-01T01:29:01.548Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-504",
+                      "URD-505",
+                      "URD-506",
+                      "URD-507",
+                      "URD-508"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -11450,6 +13050,15 @@
               "id": "368",
               "guid": "c7d19c3e-b1c8-4645-9f50-35376a712abe",
               "text": "<p>UI-5: The volunteer administrator interface shall allow administrators to review applications, view backgroundcheck and certificate verification statuses, and approve eligible volunteers. (FR-1.6, FR-2.1 to FR-2.4)</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-491",
+                  "URD-492",
+                  "URD-493",
+                  "URD-494",
+                  "URD-483"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "230",
@@ -11472,6 +13081,24 @@
                     "name": "T00758528"
                   },
                   "changedOn": "2026-12-01T01:19:48.492Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-491",
+                      "URD-492",
+                      "URD-493",
+                      "URD-494",
+                      "URD-483"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -11479,6 +13106,16 @@
               "id": "369",
               "guid": "d45a070b-d6a4-4205-8cee-f0a8dbf3a675",
               "text": "<p>UI-6: The assignment screen shall display recommended volunteers with their qualifications, availability,interests, assignment history, and engagement score, and shall require the administrator to confirm each assignment. (FR-4.1 to FR-4.6)</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-520",
+                  "URD-521",
+                  "URD-522",
+                  "URD-523",
+                  "URD-524",
+                  "URD-525"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "230",
@@ -11512,6 +13149,25 @@
                     "name": "T00758528"
                   },
                   "changedOn": "2026-12-01T01:29:45.627Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-520",
+                      "URD-521",
+                      "URD-522",
+                      "URD-523",
+                      "URD-524",
+                      "URD-525"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -11519,6 +13175,13 @@
               "id": "370",
               "guid": "5a786fcb-8142-49c0-8751-d311743d6093",
               "text": "<p>UI-7: The reporting screen shall allow administrators to request and view daily reports and seven day forecasts,with possible volunteer shortages clearly identified. (FR-5.3 to FR-5.5)</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-540",
+                  "URD-541",
+                  "URD-542"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "230",
@@ -11552,6 +13215,22 @@
                     "name": "T00758528"
                   },
                   "changedOn": "2026-12-01T01:30:06.428Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-540",
+                      "URD-541",
+                      "URD-542"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -11588,6 +13267,12 @@
               "id": "372",
               "guid": "a3cff4f2-ef5d-461e-8a01-36062ba477c3",
               "text": "<p>UI-9: Forms shall identify required fields. When information is missing or invalid, the VMS shall identify the affected fields and prevent saving. (FR-1.5, FR-3.6)</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-482",
+                  "URD-509"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "230",
@@ -11621,6 +13306,21 @@
                     "name": "T00758528"
                   },
                   "changedOn": "2026-12-01T01:30:39.555Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-482",
+                      "URD-509"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -11778,6 +13478,9 @@
               "links": {
                 "reference": [
                   "URD-670"
+                ],
+                "satisfaction": [
+                  "URD-492"
                 ]
               },
               "history": [
@@ -11816,6 +13519,20 @@
                     "name": "T00758528"
                   },
                   "changedOn": "2026-12-06T09:19:14.685Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-492"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -11823,6 +13540,11 @@
               "id": "377",
               "guid": "47571240-ebd8-4cdf-81e8-9e7e895efc5a",
               "text": "<p>SI-2: The VMS shall receive background check results from the BCS, match each result to the correct request andvolunteer, and update the check status. (FR-2.3)</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-493"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "232",
@@ -11845,6 +13567,20 @@
                     "name": "T00758528"
                   },
                   "changedOn": "2026-12-01T01:22:33.934Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-493"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -11852,6 +13588,11 @@
               "id": "378",
               "guid": "37af4de8-0060-48bf-8d44-4d30aae38e9a",
               "text": "<p>SI-3: While a result is outstanding, including outside police working hours, the VMS shall keep the check pendingand prevent approval. (FR-2.4)</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-494"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "232",
@@ -11874,6 +13615,20 @@
                     "name": "T00758528"
                   },
                   "changedOn": "2026-12-01T01:22:44.559Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-494"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -11884,6 +13639,9 @@
               "links": {
                 "reference": [
                   "URD-576"
+                ],
+                "satisfaction": [
+                  "URD-495"
                 ]
               },
               "history": [
@@ -11922,6 +13680,20 @@
                     "name": "T00758528"
                   },
                   "changedOn": "2026-12-06T09:19:14.685Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-495"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -11933,6 +13705,9 @@
                 "reference": [
                   "URD-576",
                   "URD-671"
+                ],
+                "satisfaction": [
+                  "URD-483"
                 ]
               },
               "history": [
@@ -11983,6 +13758,20 @@
                     "name": "T00758528"
                   },
                   "changedOn": "2026-12-06T09:19:14.685Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-483"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -12052,6 +13841,11 @@
               "links": {
                 "reference": [
                   "URD-665"
+                ],
+                "satisfaction": [
+                  "URD-538",
+                  "URD-539",
+                  "URD-540"
                 ]
               },
               "history": [
@@ -12101,6 +13895,22 @@
                     "name": "T00758528"
                   },
                   "changedOn": "2026-12-06T09:19:14.685Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-538",
+                      "URD-539",
+                      "URD-540"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -12111,6 +13921,10 @@
               "links": {
                 "reference": [
                   "URD-672"
+                ],
+                "satisfaction": [
+                  "URD-553",
+                  "URD-554"
                 ]
               },
               "history": [
@@ -12160,6 +13974,21 @@
                     "name": "T00758528"
                   },
                   "changedOn": "2026-12-06T09:19:14.685Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-553",
+                      "URD-554"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -12440,6 +14269,11 @@
               "id": "390",
               "guid": "0dd1241e-5425-4b5a-8600-199999c32c23",
               "text": "<p>CI-2: All communication between browsers, the VMS, and external services should be encrypted using HTTPS with TLS 1.2 or higher. The BCS connection shall also follow any security requirements set by its operator.(Proposed; FR-7.6)</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-461"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "236",
@@ -12473,6 +14307,20 @@
                     "name": "T00758528"
                   },
                   "changedOn": "2026-12-01T01:40:23.833Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-461"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -12480,6 +14328,11 @@
               "id": "391",
               "guid": "5e427955-17f2-4adc-ac2b-cb6d2cdf9719",
               "text": "<p>CI-3: The VMS shall send volunteers a notification of each new assignment, including the case reference and where to view the details. (FR-6.1)</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-550"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "236",
@@ -12513,6 +14366,20 @@
                     "name": "T00758528"
                   },
                   "changedOn": "2026-12-01T01:40:33.337Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-550"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -12520,6 +14387,12 @@
               "id": "392",
               "guid": "515316de-f78c-452b-8bd0-f056dd1635bb",
               "text": "<p>CI-4: The VMS shall alert administrators to possible volunteer shortages and provide daily updates aboutupcoming volunteer requirements. (FR-6.2, FR-6.3)</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-551",
+                  "URD-552"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "236",
@@ -12542,6 +14415,21 @@
                     "name": "T00758528"
                   },
                   "changedOn": "2026-12-01T01:25:53.712Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-551",
+                      "URD-552"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -12549,6 +14437,11 @@
               "id": "393",
               "guid": "2326b95a-b379-4be9-8a05-d2b47bfcfc0c",
               "text": "<p>CI-5: The VMS shall support email, SMS, and in-application notifications. (FR-6.4)</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-553"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "236",
@@ -12571,6 +14464,20 @@
                     "name": "T00758528"
                   },
                   "changedOn": "2026-12-01T01:26:10.352Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-553"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -12578,6 +14485,11 @@
               "id": "394",
               "guid": "0499b487-5e37-4b55-8af2-0103b8525559",
               "text": "<p>CI-6: Email and SMS messages should not contain sensitive senior, student, or background check information.Users should log in to view it. (Proposed; FR-7.6)</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-461"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "236",
@@ -12600,6 +14512,20 @@
                     "name": "T00758528"
                   },
                   "changedOn": "2026-12-01T01:26:22.511Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-461"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
@@ -12607,6 +14533,11 @@
               "id": "395",
               "guid": "e55c2c0f-505f-4b10-bd78-49a0586d41a4",
               "text": "<p>CI-7: The VMS shall record each unsuccessful notification attempt and inform administrators of the delivery problem. (FR-6.5)</p>",
+              "links": {
+                "satisfaction": [
+                  "URD-554"
+                ]
+              },
               "history": [
                 {
                   "affectedNodeId": "236",
@@ -12640,6 +14571,20 @@
                     "name": "T00758528"
                   },
                   "changedOn": "2026-12-01T01:40:49.529Z"
+                },
+                {
+                  "addedLink": {
+                    "target": [
+                      "URD-554"
+                    ],
+                    "type": "satisfaction"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-06T09:52:18.743Z"
                 }
               ]
             },
