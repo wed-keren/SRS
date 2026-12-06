@@ -1,0 +1,23 @@
+{
+  "id": "SRS",
+  "description": "User Requirement",
+  "group": {
+    "name": "Zendev"
+  },
+  "documents": [
+    "VMS.json",
+    "URD c.json",
+    "URD.json"
+  ],
+  "traceability": {
+    "reference": {
+      "name": "Reference",
+      "source": "References",
+      "target": "Referenced by"
+    }
+  },
+  "metadata": {
+    "format": "2.22",
+    "saveHistory": true
+  }
+}
