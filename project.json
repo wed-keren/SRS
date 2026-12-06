@@ -12,8 +12,18 @@
   "traceability": {
     "reference": {
       "name": "Reference",
-      "source": "References",
-      "target": "Referenced by"
+      "source": "refers to",
+      "target": "is referenced by"
+    },
+    "satisfaction": {
+      "name": "satisfaction",
+      "source": "satisfies",
+      "target": "is satisfied by"
+    },
+    "verification": {
+      "name": "verification",
+      "source": "verifies",
+      "target": "is verified by"
     }
   },
   "metadata": {
